@@ -1,8 +1,11 @@
 # PostGIS Database Orchestration
 
 **Student:** Sophia Rooney
+
 **Course:** GIST 604B – Open Source GIS
+
 **Module:** Module 4 - PostGIS Database Orchestration
+
 **University of Arizona**
 
 ## Project Description
